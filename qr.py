@@ -1,6 +1,6 @@
 import qrcode
 url = input("Enter your URL: \n")
-path = "C:\\Users\\Devansh\\Desktop\\QR Generator\\QR\\img.png"
+path = "img/my_qr.png"
 
 qr = qrcode.QRCode()
 qr.add_data(url)
